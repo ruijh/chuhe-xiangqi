@@ -1,0 +1,99 @@
+.portable .mast nav a,.portable nav button { font-size:16px; letter-spacing:0; white-space:nowrap; }
+.portable .mast { gap:12px; }
+.portable nav { gap:clamp(11px,1.8vw,28px); }
+.portable #online { font-size:14px; }
+.portable #storage-alert { padding:8px; background:#fff4d7; text-align:center; color:var(--red); }
+.portable #story h1 { line-height:1.3; }
+.portable .row { gap:5px; }
+.portable .red { color:var(--red); }
+.portable .source { margin:5px 0 13px; }
+.portable .duel { margin:14px 0 0; display:flex; gap:9px; }
+.portable .duel button { flex:1; font-size:15px; padding:8px 3px; }
+.portable .teaser { margin-top:19px; padding-top:12px; border-top:1px solid var(--rule); }
+.portable .teaser .row { margin-bottom:6px; }
+.portable .teaser h2 { font-size:22px !important; }
+.portable .teaser .row button { padding:4px; color:var(--jade); font-size:14px; }
+.portable .featured { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+.portable .featured a { color:var(--ink); text-align:center; padding:10px 0; background:#aa7a3e0c; border:1px solid var(--rule); border-radius:4px; font:700 19px/1.3 var(--title); }
+.portable .featured a:hover { color:var(--red); border-color:currentColor; }
+.portable #sheet:has(#library),.portable #sheet:has(.archive-list) { width:min(705px,94vw); max-width:94vw; }
+.portable .pick { display:flex; align-items:center; width:100%; gap:10px; text-align:left; padding:11px 3px; border-bottom:1px solid var(--rule); }
+.portable .pick:hover { background:#f4e5c8; }
+.pick strong { display:block; font:700 21px/1.2 var(--title); }
+.pick small { color:var(--soft); display:block; margin-top:3px; }
+.pick > :first-child { flex:1; overflow-wrap:anywhere; min-width:0; }
+.pick > :last-child { font-size:14px; color:var(--jade); }
+.portable .progress { margin:8px 0; justify-content:space-between; }
+.portable select { padding:4px 6px; }
+.portable .library-filters select { padding:6px; }
+.portable .readout { margin:14px 0 0; background:#1654470c; border-left:3px solid var(--jade); padding:12px; }
+.portable .readout strong,.portable .turn { font:700 23px/1.4 var(--title); }
+.portable .table { width:100%; margin-top:10px; }
+.portable .triplet { display:grid; grid-template-columns:3em repeat(3,minmax(0,1fr)); gap:4px; align-items:center; text-align:center; padding:6px 0; font-size:15px; border-bottom:1px solid var(--rule); width:100%; font-variant-numeric:tabular-nums; }
+.portable .triplet.head { background:#ad854719; font-size:13px; color:var(--soft); }
+.portable .triplet.current { background:#15544611; font-weight:700; }
+.portable .triplet .miss { color:#756c5d; font-size:12px; }
+.portable .triplet .break { background:#a5312016; color:var(--red); border-radius:3px; }
+.portable .turn { margin:9px 0; }
+.portable .scrub { display:flex; align-items:center; gap:11px; font-size:14px; margin-top:9px; }
+.scrub input { min-width:0; flex:1; accent-color:var(--jade); }
+.portable .tape { display:flex; align-items:center; gap:5px; margin:12px 0; }
+.portable .tape button { flex:1; font-size:14px; padding:7px 3px; }
+.portable .first-pieces button { padding:4px 10px; }
+.portable .fine { font-size:13px; color:var(--soft); }
+.portable .line-tabs { margin-top:15px; grid-template-columns:.72fr 1fr 1.25fr 1fr; }
+.portable .local-lines {max-height:26vh;overflow-y:auto;margin:10px 0;}
+.portable summary { cursor:pointer; }
+.portable #story .big { margin:13px 0 6px; }
+.portable .live-status { min-height:1.6em; }
+.portable .sheethead h2 {font-size:25px}
+.portable .fine a {text-decoration:underline}
+.portable .split-btn {padding:2px 0; color:var(--red); text-align:left;}
+.portable .boardfoot button[aria-pressed=true] {color:var(--red);font-weight:700;}
+@media(max-height:800px) and (min-width:921px) {
+  .portable .teaser { margin-top:12px; padding-top:10px; }
+  .portable .under {margin:6px 0;}
+  .portable .source,.portable .turn {margin:5px 0;}
+  .portable #story h1 {font-size:35px;}
+  .portable .triplet {padding:4px 0;}
+}
+@media(max-width:920px) {
+  .portable .mast {gap:0;}
+  .portable nav {gap:4px;}
+  .portable .mast nav a,.portable nav button {font-size:14px;}
+  .portable #online {font-size:13px;padding:5px 1px;}
+  .portable .featured a {font-size:16px;}
+  .portable .triplet {font-size:13px;}
+  .portable main {padding-top:10px;gap:10px;}
+  .portable main .left {order:-2;width:min(92%,clamp(240px,calc(90svh - 432px),411px));}
+  .portable main.inplay .left {width:min(92%,clamp(250px,calc(90svh - 398px),411px));}
+  .portable .boardfoot {margin-top:9px;}
+  .portable .boardfoot button {padding:5px 6px;}
+  .portable #players {margin-bottom:6px;}
+  .portable main:not(.inplay) #story {padding:14px 17px;}
+  .portable main:not(.inplay) #story h1 {font-size:28px; margin:3px 0;}
+  .portable .line-tabs {margin-top:8px;}
+  .portable .line-tabs button {font-size:13px;padding:7px 0;}
+  .portable .intro-note {font-size:14px; margin-top:7px;}
+  .portable .first-pieces {margin-top:8px;gap:4px; font-size:13px;}
+  .portable .first-pieces button {padding:4px 7px;}
+  .portable #story .big {margin-top:10px; padding:9px 3px; font-size:19px;}
+  .portable .source {margin:1px 0 5px; font-size:12px;}
+  .portable .moves {max-height:100px;}
+  .portable .triplet {padding:3px 0;}
+  .portable .duel button {font-size:14px;}
+  .portable .tape button {font-size:13px;}
+  .portable .account button {max-width:6.8em;}
+  .portable .table {margin-top:5px;}
+  .portable main.inplay #story { padding:16px 18px; }
+  .portable main.inplay #story h1 {font-size:26px;}
+  .portable .turn {font-size:19px;}
+}
+@media(max-width:385px) {
+  .portable .account {gap:4px;}
+  .portable .brand {font-size:20px;gap:6px;}
+  .portable #story {padding:19px 16px;}
+  .portable .featured a {font-size:15px;}
+  .portable nav {gap:0;}
+  .portable .mast nav a,.portable nav button {font-size:13px;}
+}

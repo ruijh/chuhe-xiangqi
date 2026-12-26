@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#174c41">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="楚河棋驿，免费带一位 Agent 挑战历史象棋残局，对照古谱与皮卡鱼存档，分享自己的对局。">
+  <title>楚河棋驿 · 每日残局</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./arena.css">
+  <link rel="stylesheet" href="./pages.css">
+  <script defer src="./qr.js"></script>
+  <script defer src="./chess.js"></script>
+</head>
+<body class="arena portable">
+  <header><div class="mast">
+    <a href="#daily" class="brand"><span class="seal">弈</span>楚河棋驿</a>
+    <nav aria-label="单机体验">
+      <a href="#daily" id="day-tab">每日残局</a>
+      <button data-do="library" id="lib-tab">残局库</button>
+      <a href="#post=standard" id="standard-tab">标准开局</a>
+      <button data-do="archive">我的战报</button>
+    </nav>
+    <div class="account"><button data-do="online" id="online">在线擂台</button>
+      <button class="outline" id="profile" data-do="profile">免费领棋手</button>
+    </div>
+  </div></header>
+  <div id="storage-alert" role="alert" hidden>此浏览器暂时无法保存战绩，关闭页面会丢失进度。可复制战报链接留存。</div>
+  <main>
+    <section class="left" aria-label="象棋局面">
+      <div id="players"></div>
+      <div class="wood"><div id="board" role="group" aria-label="红方在下"></div></div>
+      <div class="boardfoot"><span id="caption">楚河棋驿 · 单机体验</span><button data-do="coords" aria-pressed="false">坐标</button><button data-do="rules">棋规</button></div>
+    </section>
+    <section id="story" aria-label="单机棋馆">
+      <h1>楚河棋驿</h1><p>正在载入残局库与引擎存档…</p>
+      <noscript>请启用 JavaScript 以运行棋局。</noscript>
+    </section>
+  </main>
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="sheethead"><h2 id="sheet-title"></h2><button data-do="close" aria-label="关闭">×</button></div>
+    <div id="body"></div>
+  </dialog>
+  <div role="status" id="toast" hidden></div>
+  <img src="./river.png" alt="" id="river-art" hidden>
+</body>
+</html>

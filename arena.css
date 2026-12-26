@@ -1,0 +1,144 @@
+.arena a { text-decoration:none; }
+.arena .brand { color:var(--ink); }
+.arena nav a { position:relative; padding:9px 5px; }
+.arena .account button { max-width:11em; text-overflow:ellipsis; overflow:hidden; white-space:nowrap; }
+.arena main { width:min(1190px,94%); grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:5%; }
+.arena #story { padding:clamp(23px,2.7vw,40px); }
+.arena #story:before { background:#fff9ebdf; }
+.arena #story h1 { font-size:clamp(32px,3.4vw,52px); margin:15px 0 7px; overflow-wrap:anywhere; }
+.arena #story h2 { font-size:26px; }
+.arena #story h3 { font-size:22px; margin:16px 0 4px; }
+.arena #caption { margin-right:auto; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.arena .name strong { max-width:9em; min-width:0; white-space:nowrap; }
+.stamp { color:var(--red); font:700 19px/1.5 var(--title); letter-spacing:.08em; }
+.arena .muted,.source,.share-box small,.empty { color:var(--soft); font-size:14px; }
+.arena .intro-note { margin-top:16px; }
+.first-pieces { display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin-top:12px; font-size:14px; }
+.first-pieces span { margin-right:4px; color:var(--soft); }
+.first-pieces button { padding:4px 10px; border:1px solid var(--rule); border-radius:4px; }
+.first-pieces button[aria-pressed=true] { color:var(--jade); background:#15544611; border-color:var(--jade); font-weight:700; }
+.arena .big {
+  display:block;
+  margin:18px 0 5px;
+  padding:12px 14px;
+  width:100%;
+  font:700 21px/1.45 var(--title);
+  text-align:center;
+  background:var(--jade);
+  color:var(--paper);
+  border:1px solid #123b35;
+  outline:1px solid #d5b98970;
+  outline-offset:-5px;
+  border-radius:5px;
+  letter-spacing:.04em;
+}
+.arena .big:hover { color:white; background:#103e35; }
+.under,.share-tools,.history-line {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  font-size:14px;
+  gap:5px;
+}
+.under { color:var(--soft); margin:10px 0 14px; }
+.under button,.share-tools button { padding:5px 0; color:var(--jade); }
+.under a:hover,.share-tools button:hover,.history-line:hover,.more:hover { text-decoration:underline; }
+.under button[data-do=cancel],#body button[data-do=logout] { color:var(--red); }
+.rank-block { margin-top:12px; }
+.under + .rank-block { border-top:1px solid var(--rule); padding-top:18px; }
+.switch { display:flex; gap:2px; }
+.switch button { padding:4px 13px; font-size:14px; color:var(--soft); border-radius:3px; }
+.switch .picked { background:var(--ink); color:var(--paper); }
+.switch .picked:hover { background:var(--jade); color:white; }
+.rank-line {
+  display:grid;
+  grid-template-columns:3em 1.35fr 1fr 3em;
+  align-items:center;
+  font-size:15px;
+  text-align:center;
+  padding:9px 0;
+  border-bottom:1px solid #8d724639;
+}
+.rank-line span:nth-child(2) { text-align:left; overflow-wrap:anywhere; }
+.rank-line span:nth-child(3),.rank-line b,.rank-line strong,#reset { font-variant-numeric:tabular-nums; }
+.rank-line b,.rank-line strong,.my-place { color:var(--red); }
+.rank-head { color:var(--soft); background:#a27a3420; }
+.my-place { font-size:14px; margin:6px 0; }
+.rank-line.mine,.rank-line:hover,.history-line:hover { background:#efdfb664; }
+.ranking { max-height:40vh; overflow:auto; }
+.empty { padding:21px 0; text-align:center; border-bottom:1px solid var(--rule); }
+.more { display:block; text-align:center; margin-top:10px; font-size:14px; }
+.history-line { padding:13px 0; border-bottom:1px solid var(--rule); }
+.arena .latest { margin:25px 0 8px; color:var(--red); }
+.arena .duo { font:700 23px/1.5 var(--title); margin:8px 0; overflow-wrap:anywhere; }
+.arena .result,.source-report {
+  color:var(--jade);
+  padding:10px 14px;
+  border-left:3px solid var(--jade);
+  background:#18544710;
+  display:block;
+  margin:12px 0;
+}
+.result strong {font:700 22px/1.4 var(--title);}
+.variation-note { font-size:15px; }
+.share-box {
+  display:grid;
+  grid-template-columns:112px minmax(0,1fr);
+  gap:16px;
+  align-items:center;
+  margin:14px 0;
+  border-top:1px solid var(--rule);
+  padding-top:15px;
+}
+.share-box > div { min-width:0; }
+.share-box small { display:block; line-height:1.4; font-size:12px; }
+.share-box canvas { width:100%; image-rendering:pixelated; }
+.arena .share-box input { width:100%; font-size:13px; padding:6px; }
+.share-tools button { font-weight:600; }
+.arena form { gap:5px; }
+.arena form label { display:block; margin:7px 0; }
+.arena #sheet { max-width:min(440px,94vw); }
+.arena #sheet .big { margin-top:8px; }
+.arena button.big:not(:disabled):hover { color:white; background:#103e35; }
+.arena #poster { display:block; max-height:calc(86dvh - 220px); max-width:100%; margin:auto; }
+.arena #sheet:has(#poster) #body { padding:12px 16px; }
+.arena #save-png { padding:8px; font-size:18px; }
+.arena form input:not([type=radio]) { width:100%; display:block; padding:10px; margin-top:5px; }
+.arena form input[type=radio] { width:auto; display:inline; accent-color:var(--jade); }
+.arena fieldset { border:1px solid var(--rule); margin:16px 0; }
+.arena fieldset label { cursor:pointer; }
+.arena fieldset small { color:var(--soft); margin-left:10px; }
+.center { text-align:center; font-size:14px; }
+#form-notice { color:var(--red); }
+#form-notice:empty {display:none}
+@media(max-height:800px) and (min-width:921px) {
+  .arena #story {padding:22px 30px}
+  .arena #story h1 {font-size:37px;margin-top:8px}
+  .arena .intro-note,.arena .big { margin-top:10px; }
+  .rank-line {padding:5px 0}
+  .under + .rank-block {padding-top:10px}
+}
+@media(max-width:920px) {
+  .arena main { width:min(96%,530px); display:flex; flex-direction:column; gap:14px; }
+  .arena .left { width:min(92%,425px); }
+  .arena #story { width:100%; order:-1; padding:22px; }
+  .arena main:has(.latest) .left { order:-2; }
+  .arena .home-link { display:none; }
+  .arena .account { margin-left:auto; }
+  .arena .account button { max-width:8em; }
+  .arena .name strong { font-size:19px; max-width:6em; }
+  .arena #story h1 { font-size:34px; margin-top:8px; }
+  .arena #story h2 { font-size:23px; }
+  .arena .big { margin-top:12px; }
+  .arena .rank-line { font-size:13px; }
+  .arena .share-box { grid-template-columns:86px minmax(0,1fr); gap:10px; }
+  .arena .share-tools button { font-size:13px; }
+  .arena .intro-note { font-size:15px; margin-top:8px; }
+  .arena .duo {font-size:19px; overflow-wrap:anywhere}
+  .arena .stamp { font-size:17px; }
+  .arena .muted { font-size:12px; }
+  .arena .under { font-size:13px; }
+  .arena .rank-block .row {gap:6px}
+  .arena .switch button {padding:4px 8px}
+}
